@@ -1,56 +1,71 @@
 <!DOCTYPE html>
-<html lang="en">
-<head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Your Name | Portfolio</title>
+<html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>David and Harper | Portfolio</title>
 <style>
-  /* Change these to restyle the whole site */
-  :root { --bg:#ffffff; --text:#17202a; --accent:#2438d6; --block:#ffd84d; color-scheme:light; }
-  @media (prefers-color-scheme:dark) {
-    :root { --bg:#12151c; --text:#eef0f4; --accent:#9dabff; --block:#4a3f12; color-scheme:dark; }
-  }
-  * { box-sizing:border-box; margin:0; }
-  body { background:var(--bg); color:var(--text); font:1.05rem/1.6 "Trebuchet MS", Verdana, sans-serif; max-width:1000px; margin:auto; padding:2rem 1.25rem; }
-  h1 { font-size:clamp(2.5rem,9vw,5.5rem); line-height:1; margin:2rem 0 1rem; }
-  h2 { font-size:1.4rem; margin-bottom:.25rem; }
-  p { max-width:60ch; }
-  a { color:var(--accent); }
-  .grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(280px,1fr)); gap:2rem; margin:3rem 0; }
-  .image { aspect-ratio:4/3; background:var(--block); margin-bottom:.75rem; }
-  .image img { width:100%; height:100%; object-fit:cover; display:block; }
-</style>
-</head>
-<body>
-  <header>
-    <h1>Your Name</h1>
-    <p>One sentence about what you do and the kind of work you want.</p>
-  </header>
+*{box-sizing:border-box;margin:0}html{scroll-behavior:smooth;color-scheme:light}
+body{background:#fff;color:#1d191b;font:1rem/1.6 Helvetica,Arial,sans-serif}
+img{display:block;width:100%;height:auto;margin:1.5rem 0}
+nav{position:sticky;top:0;background:#fff;border-bottom:3px solid #d5102f;display:flex;gap:1.25rem;overflow-x:auto;white-space:nowrap;padding:.75rem 1.25rem}
+a{color:#b00c26}
+header,section,footer{max-width:1100px;margin:auto;padding:2rem 1.25rem;scroll-margin-top:3rem}
+h2{font:900 clamp(2rem,6vw,3.5rem)/1.1 "Arial Black",Arial,sans-serif}
+.sub{font-size:1.3rem}h3{margin:1rem 0}
+dl,.two{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:1.5rem;margin:1.5rem 0}
+dt{font-weight:bold}dd{margin:0}p{max-width:70ch;margin-bottom:.5rem}
+</style></head><body>
+<nav><a href="#about">About us</a><a href="#raglan">Raglan Roast</a><a href="#spinoff">The Spinoff</a><a href="#aa">AA Pet Insurance</a><a href="#flyingnun">Flying Nun Records</a><a href="#nz">100% Pure New Zealand</a><a href="#asb">ASB</a><a href="#photography">Photography</a><a href="#contact">Contact</a></nav>
+<header><h1><img src="cover.jpg" alt="David and Harper"></h1></header>
+<section id="about"><img src="about.jpg" alt="About us"><div class="two">
+<div><h3>David</h3><p>I have years of experience using Comic Sans and Wingdings, honed during internships at Onfire Design and Windsor Creative.</p><p>Now I’m a broke student whose money goes to vinyl (nearly 100 records) and cinema tickets, so my priorities are clearly in order.</p><p>Outside of being a creative genius, I’m a recreational photographer, and if you’ve ever had a close call with a cyclist, yes, that was probably me.</p></div>
+<div><h3>Harper</h3><p>Lover of the Oxford comma. Hater of bad puns. My notes app currently holds 1,328 lists where I brain dump all my creative juices and unfinished thoughts.</p><p>Former Content and Comms Intern for Black Sticks NZ. Went viral on the Kiwiyo TikTok page. And had a mullet when I was 13.</p></div></div></section>
+<section id="raglan"><h2>Raglan Roast</h2><p class="sub">From start to finish</p><dl><div><dt>Objective</dt><dd>Give cafés a real reason to choose Raglan Roast as their bean supplier.</dd></div><div><dt>Insight</dt><dd>Coffee and toilet trips go hand in hand. One sip and you’re off.</dd></div><div><dt>Idea</dt><dd>Show that Raglan Roast cares about the whole coffee process, from front end to back end.</dd></div></dl>
+<img src="raglan-1.jpg" alt="Raglan Roast, image 1" loading="lazy">
+<img src="raglan-2.jpg" alt="Raglan Roast, image 2" loading="lazy">
+<img src="raglan-3.jpg" alt="Raglan Roast, image 3" loading="lazy">
+<img src="raglan-4.jpg" alt="Raglan Roast, image 4" loading="lazy">
+</section>
+<section id="spinoff"><h2>The Spinoff</h2><p class="sub">Sticker hijack</p><dl><div><dt>Objective</dt><dd>Encourage people to discover stories from The Spinoff that show how today’s social issues affect their everyday lives, driving more traffic to thespinoff.co.nz.</dd></div><div><dt>Insight</dt><dd>Headlines are easy to scroll past; the things in our hands aren’t.</dd></div><div><dt>Idea</dt><dd>Turn everyday objects into hard-hitting news stories.</dd></div></dl>
+<img src="spinoff-1.jpg" alt="The Spinoff, image 1" loading="lazy">
+<img src="spinoff-2.jpg" alt="The Spinoff, image 2" loading="lazy">
+<img src="spinoff-3.jpg" alt="The Spinoff, image 3" loading="lazy">
+<img src="spinoff-4.jpg" alt="The Spinoff, image 4" loading="lazy">
+</section>
+<section id="aa"><h2>AA Pet Insurance</h2><p class="sub">Keeping the mischievous covered</p><dl><div><dt>Objective</dt><dd>Make AA the first name Kiwi pet owners think of for pet insurance, in a country where most love their pets but few insure them.</dd></div><div><dt>Insight</dt><dd>We love our pets because they’re silly. The same reckless, fearless nature that gets them into trouble is what we’d never change.</dd></div><div><dt>Idea</dt><dd>Celebrate the mischievous nature of pets, even when it costs their owners.</dd></div></dl>
+<img src="aa-1.jpg" alt="AA Pet Insurance, image 1" loading="lazy">
+<img src="aa-2.jpg" alt="AA Pet Insurance, image 2" loading="lazy">
+<img src="aa-3.jpg" alt="AA Pet Insurance, image 3" loading="lazy">
+</section>
+<section id="flyingnun"><h2>Flying Nun Records</h2><p class="sub">Curated Pressings</p><dl><div><dt>Objective</dt><dd>Make physical media more desirable than digital music streaming.</dd></div><div><dt>Insight</dt><dd>Vinyl lovers don’t just own their records. They’re proud of them, and they want their collection to be seen.</dd></div><div><dt>Idea</dt><dd>Give people a reason to choose records over Spotify.</dd></div></dl>
+<img src="flyingnun-1.jpg" alt="Flying Nun Records, image 1" loading="lazy">
+<img src="flyingnun-2.jpg" alt="Flying Nun Records, image 2" loading="lazy">
+<img src="flyingnun-3.jpg" alt="Flying Nun Records, image 3" loading="lazy">
+<img src="flyingnun-4.jpg" alt="Flying Nun Records, image 4" loading="lazy">
+<img src="flyingnun-5.jpg" alt="Flying Nun Records, image 5" loading="lazy">
+</section>
+<section id="nz"><h2>100% Pure New Zealand</h2><p class="sub">Come play in “New Zealand”</p><dl><div><dt>Opportunity</dt><dd>GTA 6, the most anticipated launch in gaming history, unlocks at midnight in New Zealand before anywhere else, so overseas gamers are switching their console’s region to New Zealand to play hours earlier.</dd></div><div><dt>Insight</dt><dd>For one night, thousands of people are choosing to be “Kiwis.”</dd></div><div><dt>Idea</dt><dd>You’ve made the switch. Now make the trip.</dd></div></dl>
+<img src="nz-1.jpg" alt="100% Pure New Zealand, image 1" loading="lazy">
+<img src="nz-2.jpg" alt="100% Pure New Zealand, image 2" loading="lazy">
+<img src="nz-3.jpg" alt="100% Pure New Zealand, image 3" loading="lazy">
+<img src="nz-4.jpg" alt="100% Pure New Zealand, image 4" loading="lazy">
+<img src="nz-5.jpg" alt="100% Pure New Zealand, image 5" loading="lazy">
+<img src="nz-6.jpg" alt="100% Pure New Zealand, image 6" loading="lazy">
+</section>
+<section id="asb"><h2>ASB</h2><p class="sub">Savings is our middle name</p><dl><div><dt>Objective</dt><dd>Make people remember that “Savings” is part of ASB’s name.</dd></div><div><dt>Insight</dt><dd>Famous people hide the middle names they’d rather you didn’t know, but the best-known one in NZ banking is hiding in plain sight.</dd></div><div><dt>Idea</dt><dd>Own our middle name.</dd></div></dl>
+<img src="asb-1.jpg" alt="ASB, image 1" loading="lazy">
+<img src="asb-2.jpg" alt="ASB, image 2" loading="lazy">
+<img src="asb-3.jpg" alt="ASB, image 3" loading="lazy">
+<h3>Radio, 30 seconds: Hugh Grant’s Middle Name</h3>
+<p><i>Soft, romantic piano bed under the whole spot.</i></p>
+<p><b>Hugh Grant:</b> I’m Hugh Grant. And I keep my middle name a secret. A leading man needs a little mystery.</p>
+<p><b>VO:</b> Fair enough, Hugh. But at ASB, we don’t do secrets. That’s why we’re proud to remind you that our middle name is Savings. Auckland Savings Bank.</p>
+<p><b>VO:</b> Take our Save the Change feature, for example. Every time you spend, we round up the difference and pop it straight into your savings. Find it in the ASB app today.</p>
+<p><i>(beat, piano drops out)</i> Oh, and Hugh, about those billboards...</p>
+<p><b>Hugh Grant:</b> <i>(long pause, then quietly)</i> ...Mungo. Everyone’s seen it, haven’t they. <i>(piano resolves)</i></p></section>
 
-  <main class="grid">
-    <!-- Copy an <article> to add a project -->
-    <article>
-      <!-- Put this inside the div: <img src="project1.jpg" alt="Describe the image"> -->
-      <div class="image"></div>
-      <h2>Project one</h2>
-      <p>The problem, your insight and your idea.</p>
-    </article>
-    <article>
-      <div class="image"></div>
-      <h2>Project two</h2>
-      <p>The problem, your insight and your idea.</p>
-    </article>
-    <article>
-      <div class="image"></div>
-      <h2>Project three</h2>
-      <p>The problem, your insight and your idea.</p>
-    </article>
-  </main>
-
-  <footer>
-    <h2>About</h2>
-    <p>A short paragraph about you.</p>
-    <p><a href="mailto:you@example.com">Email me</a></p>
-  </footer>
-</body>
-</html>
+<section id="photography"><img src="photography.jpg" alt="Photography"><img src="photo-1.jpg" alt="Photography by David and Harper, image 1" loading="lazy">
+<img src="photo-2.jpg" alt="Photography by David and Harper, image 2" loading="lazy">
+</section>
+<footer id="contact"><img src="contact.jpg" alt="Contact us"><div class="two">
+<p><b>David Lowe</b><br><a href="mailto:david.lowenz@icloud.com">david.lowenz@icloud.com</a><br> <a href="https://www.linkedin.com/in/david-lowe-1b458128a/">LinkedIn</a></p>
+<p><b>Harper Bilby</b><br><a href="mailto:harperbilby@gmail.com">harperbilby@gmail.com</a><br> <a href="https://www.linkedin.com/in/harper-bilby-55081238a/">LinkedIn</a></p></div></footer>
+</body></html>
