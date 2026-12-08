@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Your Name | Portfolio</title>
+<style>
+  /* Change these to restyle the whole site */
+  :root { --bg:#ffffff; --text:#17202a; --accent:#2438d6; --block:#ffd84d; color-scheme:light; }
+  @media (prefers-color-scheme:dark) {
+    :root { --bg:#12151c; --text:#eef0f4; --accent:#9dabff; --block:#4a3f12; color-scheme:dark; }
+  }
+  * { box-sizing:border-box; margin:0; }
+  body { background:var(--bg); color:var(--text); font:1.05rem/1.6 "Trebuchet MS", Verdana, sans-serif; max-width:1000px; margin:auto; padding:2rem 1.25rem; }
+  h1 { font-size:clamp(2.5rem,9vw,5.5rem); line-height:1; margin:2rem 0 1rem; }
+  h2 { font-size:1.4rem; margin-bottom:.25rem; }
+  p { max-width:60ch; }
+  a { color:var(--accent); }
+  .grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(280px,1fr)); gap:2rem; margin:3rem 0; }
+  .image { aspect-ratio:4/3; background:var(--block); margin-bottom:.75rem; }
+  .image img { width:100%; height:100%; object-fit:cover; display:block; }
+</style>
+</head>
+<body>
+  <header>
+    <h1>Your Name</h1>
+    <p>One sentence about what you do and the kind of work you want.</p>
+  </header>
+
+  <main class="grid">
+    <!-- Copy an <article> to add a project -->
+    <article>
+      <!-- Put this inside the div: <img src="project1.jpg" alt="Describe the image"> -->
+      <div class="image"></div>
+      <h2>Project one</h2>
+      <p>The problem, your insight and your idea.</p>
+    </article>
+    <article>
+      <div class="image"></div>
+      <h2>Project two</h2>
+      <p>The problem, your insight and your idea.</p>
+    </article>
+    <article>
+      <div class="image"></div>
+      <h2>Project three</h2>
+      <p>The problem, your insight and your idea.</p>
+    </article>
+  </main>
+
+  <footer>
+    <h2>About</h2>
+    <p>A short paragraph about you.</p>
+    <p><a href="mailto:you@example.com">Email me</a></p>
+  </footer>
+</body>
+</html>
