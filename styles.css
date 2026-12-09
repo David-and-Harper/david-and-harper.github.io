@@ -154,3 +154,31 @@ main,.page-shell{max-width:var(--max);margin:0 auto;padding-left:var(--gutter);p
 .campaign-art-heading{width:min(100%,640px);max-height:160px;height:auto;object-fit:contain;object-position:left center;margin:0 0 22px;transition:none!important;transform:none!important;filter:none!important}
 .campaign-art-heading:hover{transform:none!important;filter:none!important}
 @media(max-width:700px){.campaign-art-heading{width:min(100%,480px);max-height:120px;margin-bottom:18px}}
+
+
+/* Photography page: separate, image-led portfolios */
+.photography-page{padding-top:clamp(24px,3vw,42px)}
+.photography-page>.page-art-heading{width:min(100%,760px);max-height:190px;object-fit:contain;object-position:left center;margin:0 0 20px}
+.photography-intro{max-width:590px;color:#66615e;font-size:clamp(15px,1.4vw,18px);margin:0 0 24px}
+.photography-jump{display:flex;gap:12px;flex-wrap:wrap;margin:0 0 clamp(58px,8vw,100px)}
+.photography-jump a{display:inline-flex;align-items:center;gap:18px;border:1px solid var(--line);border-radius:100px;padding:10px 17px;font-size:13px;transition:transform .22s ease,border-color .22s ease}
+.photography-jump a:hover,.photography-jump a:focus-visible{transform:scale(1.045);border-color:#aaa49c}
+.photography-jump span{color:var(--muted)}
+.photography-section{scroll-margin-top:125px;margin:0 0 clamp(76px,10vw,132px)}
+.photography-section-heading{display:flex;align-items:flex-end;justify-content:space-between;gap:20px;border-top:1px solid var(--line);padding-top:20px;margin-bottom:28px}
+.photography-kicker{font-size:10px;text-transform:uppercase;letter-spacing:.15em;color:var(--muted);font-weight:650;margin:0 0 7px}
+.photography-section-heading h2{font-size:clamp(27px,4vw,44px);line-height:1;letter-spacing:-.065em;font-weight:570;margin:0}
+.photography-count{font-size:11px;color:var(--muted);white-space:nowrap;padding-bottom:4px}
+.photography-masonry{columns:3;column-gap:16px}
+.photo-tile{display:block;break-inside:avoid;margin:0 0 16px;overflow:hidden;background:var(--soft)}
+.photo-tile img{width:100%;height:auto;display:block;transition:transform .5s var(--ease)}
+.photo-tile:hover img,.photo-tile:focus-visible img{transform:scale(1.025)}
+@media(max-width:900px){.photography-masonry{columns:2}}
+@media(max-width:600px){
+ .photography-page>.page-art-heading{max-height:125px}
+ .photography-masonry{columns:1;column-gap:0}
+ .photo-tile{margin-bottom:13px}
+ .photography-section-heading{align-items:flex-end}
+ .photography-section-heading h2{font-size:30px}
+ .photography-count{font-size:10px}
+}
