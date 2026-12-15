@@ -189,26 +189,26 @@ main,.page-shell{max-width:var(--max);margin:0 auto;padding-left:var(--gutter);p
 .photography-jump{justify-content:center}
 
 
-/* Come Play in New Zealand: editorial backdrop masonry */
-.nz-backdrop-intro{padding-bottom:clamp(24px,3vw,42px)}
+/* Come Play in New Zealand: balanced editorial image galleries */
+.nz-backdrop-intro{padding-bottom:clamp(28px,4vw,52px)}
 .nz-backdrop-intro .campaign-art-heading{margin-bottom:clamp(24px,3vw,38px)}
 .nz-explainer{max-width:760px;margin:0;font-size:clamp(18px,2.1vw,25px);line-height:1.55;letter-spacing:-.025em;color:#4e4a46}
-.nz-backdrop-section{padding:0 var(--gutter) clamp(64px,8vw,112px)}
-.backdrop-masonry{max-width:var(--max);margin:0 auto;display:grid;grid-template-columns:repeat(12,minmax(0,1fr));gap:clamp(12px,1.6vw,22px);align-items:start}
-.backdrop-tile{margin:0;overflow:hidden;background:var(--soft)}
-.backdrop-tile img{display:block;width:100%;height:auto;transition:transform .65s var(--ease)}
-.backdrop-tile:hover img{transform:scale(1.018)}
-.backdrop-wide{grid-column:span 7}
-.backdrop-narrow{grid-column:span 5}
-.backdrop-full{grid-column:3 / span 8}
-.nz-campaign-gallery{padding:0 var(--gutter)}
-.nz-gallery-label{max-width:var(--max);margin:0 auto 24px;border-top:1px solid var(--line);padding-top:18px}
-.nz-gallery-label span{font-size:11px;text-transform:uppercase;letter-spacing:.14em;color:var(--muted);font-weight:650}
-.nz-campaign-gallery .project-gallery{max-width:var(--max);margin:0 auto;padding-bottom:70px}
+.nz-backdrop-section,.nz-campaign-gallery{padding:0 var(--gutter) clamp(64px,8vw,112px)}
+.nz-gallery-heading{max-width:var(--max);margin:0 auto 22px;border-top:1px solid var(--line);padding-top:17px;display:flex;justify-content:space-between;align-items:baseline;gap:20px}
+.nz-gallery-heading span{font-size:11px;text-transform:uppercase;letter-spacing:.14em;color:var(--muted);font-weight:650}
+.nz-gallery-heading p{font-size:13px;color:var(--muted);margin:0}
+.backdrop-masonry{max-width:var(--max);margin:0 auto;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(12px,1.6vw,22px);align-items:start}
+.backdrop-tile,.nz-execution-tile{margin:0;overflow:hidden;background:var(--soft)}
+.backdrop-tile img,.nz-execution-tile img{display:block;width:100%;height:auto;transition:transform .65s var(--ease)}
+.backdrop-tile:hover img,.nz-execution-tile:hover img{transform:scale(1.018)}
+.backdrop-hero{grid-column:1 / -1}
+.nz-execution-grid{max-width:var(--max);margin:0 auto;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(12px,1.6vw,22px);align-items:start}
 @media(max-width:700px){
  .nz-backdrop-intro .campaign-art-heading{width:min(100%,480px)}
  .nz-explainer{font-size:17px;line-height:1.55}
- .backdrop-masonry{grid-template-columns:1fr;gap:13px}
- .backdrop-wide,.backdrop-narrow,.backdrop-full{grid-column:1}
- .nz-backdrop-section{padding-bottom:58px}
+ .backdrop-masonry,.nz-execution-grid{grid-template-columns:1fr;gap:13px}
+ .backdrop-hero{grid-column:1}
+ .nz-gallery-heading{display:block}
+ .nz-gallery-heading p{margin-top:7px}
+ .nz-backdrop-section,.nz-campaign-gallery{padding-bottom:58px}
 }
